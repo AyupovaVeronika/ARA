@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Основная тема приложения (черно-оранжевая) -->
+    <style name="Theme.ARA" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Основные цвета -->
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorPrimaryDark">@color/black</item>
+        <item name="colorAccent">@color/orange</item>
+
+        <!-- Цвет фона по умолчанию -->
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:colorBackground">@color/black</item>
+
+        <!-- Цвета текста -->
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">#B3FFFFFF</item>
+
+        <!-- Цвета для кнопок и элементов управления -->
+        <item name="colorButtonNormal">@color/gray_dark</item>
+        <item name="android:colorControlNormal">@color/orange</item>
+        <item name="android:colorControlActivated">@color/orange</item>
+        <item name="android:colorControlHighlight">@color/transparent_orange_20</item>
+
+        <!-- Цвет статус-бара -->
+        <item name="android:statusBarColor">@color/black</item>
+
+        <!-- Цвет навигационной панели -->
+        <item name="android:navigationBarColor">@color/black</item>
+
+        <!-- Стиль для кнопок -->
+        <item name="buttonStyle">@style/Widget.ARA.Button</item>
+    </style>
+
+    <!-- Стиль для кнопок -->
+    <style name="Widget.ARA.Button" parent="Widget.AppCompat.Button">
+        <item name="android:backgroundTint">@color/orange</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:layout_margin">4dp</item>
+    </style>
+
+    <!-- Стиль для заголовков -->
+    <style name="Widget.ARA.Title" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textColor">@color/orange</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Стиль для подзаголовков -->
+    <style name="Widget.ARA.Subtitle" parent="TextAppearance.AppCompat.Subhead">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Стиль для карточек -->
+    <style name="Widget.ARA.Card" parent="Widget.AppCompat.TextView">
+        <item name="android:background">@color/gray_dark</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="android:radius">8dp</item>
+    </style>
+</resources>

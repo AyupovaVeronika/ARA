@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black"
+    android:padding="@dimen/padding_large">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Иконка приложения -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="20dp">
+
+                <ImageView
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@mipmap/ic_app"
+                    android:alpha="0.9"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ARA"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/orange"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+            <!-- Название приложения -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ПРИЛОЖЕНИЕ ДЛЯ ПОМОЩИ"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/orange_light"
+                android:gravity="center"
+                android:letterSpacing="0.1"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="В ПОДГОТОВКЕ К ЕГЭ"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/orange_light"
+                android:gravity="center"
+                android:letterSpacing="0.1"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ПО ФИЗИКЕ"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="30dp"/>
+
+
+
+            <!-- Разделитель -->
+            <View
+                android:layout_width="80dp"
+                android:layout_height="3dp"
+                android:background="@color/orange"
+                android:layout_gravity="center"
+                android:layout_marginBottom="30dp"/>
+
+            <!-- Информация об авторе -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/rounded_card"
+                android:padding="@dimen/padding_medium"
+                android:layout_marginBottom="30dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="АВТОР РАБОТЫ:"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/orange"
+                    android:layout_marginBottom="12dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ученик 10 класса"
+                    android:textSize="15sp"
+                    android:textColor="@color/white"
+                    android:layout_marginBottom="4dp"/>
+
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Затолокин Глеб Романович"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:layout_marginBottom="16dp"/>
+
+
+
+
+
+            </LinearLayout>
+
+            <!-- Кнопки навигации -->
+            <Button
+                android:id="@+id/button_to_topics"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="НАЧАТЬ ОБУЧЕНИЕ"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:background="@drawable/rounded_button"
+                android:elevation="@dimen/elevation_medium"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/button_to_third"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="ИСТОРИЯ ПРОГРЕССА"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:background="@drawable/rounded_button_outline"
+                android:elevation="@dimen/elevation_small"
+                android:layout_marginBottom="30dp"/>
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black"
+    android:padding="@dimen/padding_medium">
+
+    <!-- Вопрос -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/rounded_card"
+        android:padding="@dimen/padding_medium"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/text_view_question_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вопрос 1 из 10"
+            android:textSize="16sp"
+            android:textColor="@color/orange"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/text_view_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Текст вопроса"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:lineSpacingExtra="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Варианты ответов -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="@drawable/rounded_card"
+        android:padding="@dimen/padding_medium"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Выберите ответ:"
+            android:textSize="16sp"
+            android:textColor="@color/gray_text"
+            android:layout_marginBottom="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/radio_group_options"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="8dp">
+
+            <RadioButton
+                android:id="@+id/radio_button_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Вариант 1"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:buttonTint="@color/orange"
+                android:paddingVertical="12dp"/>
+
+            <RadioButton
+                android:id="@+id/radio_button_2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Вариант 2"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:buttonTint="@color/orange"
+                android:paddingVertical="12dp"/>
+
+            <RadioButton
+                android:id="@+id/radio_button_3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Вариант 3"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:buttonTint="@color/orange"
+                android:paddingVertical="12dp"/>
+
+            <RadioButton
+                android:id="@+id/radio_button_4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Вариант 4"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:buttonTint="@color/orange"
+                android:paddingVertical="12dp"/>
+
+        </RadioGroup>
+
+    </LinearLayout>
+
+    <!-- Кнопки навигации -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/rounded_card"
+        android:padding="@dimen/padding_medium">
+
+        <Button
+            android:id="@+id/button_next"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="Далее"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/rounded_button"
+            android:elevation="@dimen/elevation_medium"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/button_finish"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="Завершить"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/rounded_button"
+            android:elevation="@dimen/elevation_medium"
+            android:visibility="gone"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

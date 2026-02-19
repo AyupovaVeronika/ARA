@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="black">#000000</color>
+    <color name="orange">#DB6923</color>
+    <color name="orange_dark">#824017</color>
+    <color name="orange_light">#F69153</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Оттенки серого для черной темы -->
+    <color name="gray_dark">#212121</color>
+    <color name="gray_medium">#333333</color>
+    <color name="gray_light">#424242</color>
+    <color name="gray_text">#B3B3B3</color>
+
+    <!-- Прозрачные версии -->
+    <color name="transparent_orange_10">#1AFF9800</color>
+    <color name="transparent_orange_20">#33FF9800</color>
+    <color name="transparent_orange_50">#80FF9800</color>
+    <color name="transparent_white_10">#1AFFFFFF</color>
+    <color name="transparent_white_20">#33FFFFFF</color>
+
+    <!-- Цвета для состояний -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FFC107</color>
+    <color name="info">#2196F3</color>
+</resources>
